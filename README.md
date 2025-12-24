@@ -44,8 +44,17 @@ Provided by Shivam Bansal
 
 How to Run the App
 
-### 1️⃣ Create and activate a virtual environment
+### 1️)Create and activate a virtual environment
 
 ```bash
 python -m venv venv
 source venv/bin/activate   # macOS / Linux
+
+2️)Install dependencies
+pip install -r requirements.txt
+
+3)Run the Streamlit app
+streamlit run app.py
+
+Then open:
+http://localhost:8501
